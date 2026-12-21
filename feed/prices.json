@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20T23:17:19.577Z",
+  "updated": "2026-12-21T04:21:51.768Z",
   "source": "Median of live eBay asking prices, one listing per seller. Card data from palworldtcg.gg.",
-  "freshCount": 268,
+  "freshCount": 270,
   "cards": [
     {
       "id": "bp01-001-jormuntide-ignis-savage-lava-dragon",
@@ -20,7 +20,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": -0.1,
       "d7": -1.1,
       "d30": 118.2
     },
@@ -41,7 +41,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0,
+      "d3": -0.1,
       "d7": -0.5,
       "d30": 28.1
     },
@@ -61,10 +61,10 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": -1.4,
-      "d3": -3,
-      "d7": -13.4,
-      "d30": 5.4
+      "d1": 0,
+      "d3": -2.8,
+      "d7": -8.5,
+      "d30": 4.9
     },
     {
       "id": "bp01-002-suzaku-hellfire-wings",
@@ -335,7 +335,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": -8.7,
+      "d3": 0,
       "d7": -9.1,
       "d30": -9.4
     },
@@ -442,7 +442,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": -2.8
+      "d30": 3
     },
     {
       "id": "bp01-015-mounted-machine-gun",
@@ -483,7 +483,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -31,
+      "d7": 0,
       "d30": -40.8
     },
     {
@@ -565,7 +565,7 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 2.8,
+      "d1": 0,
       "d3": 2.8,
       "d7": 2.8,
       "d30": 5.7
@@ -652,7 +652,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 3.5,
-      "d30": -11.8
+      "d30": 8.8
     },
     {
       "id": "bp01-022-stone-pickaxe",
@@ -734,7 +734,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": -0.1,
       "d7": -0.7,
       "d30": -20.6
     },
@@ -746,7 +746,7 @@
       "rarity": "SSP",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp01-025-ssp-chillet-dragon-whisperer.webp",
-      "price": 360,
+      "price": 339.99,
       "low": 229.99,
       "high": 454.91,
       "count": 5,
@@ -754,10 +754,10 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": -16.9,
-      "d7": -19.4,
-      "d30": 0
+      "d1": -5.6,
+      "d3": -14.3,
+      "d7": -23.9,
+      "d30": -5.6
     },
     {
       "id": "bp01-026-relaxaurus-hungry-gunner",
@@ -776,9 +776,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.2,
-      "d7": -1.1,
-      "d30": -45.2
+      "d3": -0.2,
+      "d7": 10.6,
+      "d30": -42.2
     },
     {
       "id": "bp01-026-osr-relaxaurus-hungry-gunner",
@@ -797,9 +797,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0,
+      "d3": -0.2,
       "d7": -0.5,
-      "d30": -32.1
+      "d30": -25
     },
     {
       "id": "bp01-026-sp-relaxaurus-hungry-gunner",
@@ -820,7 +820,7 @@
       "d1": 0,
       "d3": 18,
       "d7": 18,
-      "d30": 36.6
+      "d30": 26.6
     },
     {
       "id": "bp01-027-osr-jormuntide-surging-sea-serpent",
@@ -904,7 +904,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": 6.2
+      "d30": 4.9
     },
     {
       "id": "bp01-029-sr-azurobe-water-dragon-waltz",
@@ -923,7 +923,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.4,
+      "d3": 0.1,
       "d7": -0.2,
       "d30": -4.1
     },
@@ -1156,7 +1156,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": -13.9
+      "d30": -21.1
     },
     {
       "id": "bp01-039-sr-antique-curtain",
@@ -1280,9 +1280,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.2,
-      "d7": -0.2,
-      "d30": 11.7
+      "d3": 0,
+      "d7": -8.4,
+      "d30": 9.3
     },
     {
       "id": "bp01-044-sr-pengullet-rocket-launcher",
@@ -1385,7 +1385,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": -0.2,
       "d7": -1.2,
       "d30": -2.4
     },
@@ -1532,9 +1532,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": -0.1,
       "d7": -0.6,
-      "d30": -5.5
+      "d30": -6.3
     },
     {
       "id": "bp01-052-rushoar-reckless-destruction",
@@ -1721,7 +1721,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0,
+      "d3": -0.6,
       "d7": -1.1,
       "d30": -2.7
     },
@@ -1870,7 +1870,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": 10.5
+      "d30": 3.8
     },
     {
       "id": "bp01-064-cola-vending-machine",
@@ -1890,7 +1890,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -7.5,
+      "d7": 0,
       "d30": -7.1
     },
     {
@@ -1910,7 +1910,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 16.7,
+      "d3": 0,
       "d7": 0,
       "d30": 40.6
     },
@@ -1994,7 +1994,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 7.6,
+      "d3": 0,
       "d7": 7.6,
       "d30": -22.1
     },
@@ -2056,8 +2056,8 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 6.6,
-      "d3": 6.6,
+      "d1": 0,
+      "d3": 6.1,
       "d7": 5.1,
       "d30": -1.3
     },
@@ -2099,8 +2099,8 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": -4.6,
-      "d7": -20.5,
+      "d3": 0.1,
+      "d7": -6.6,
       "d30": -17.6
     },
     {
@@ -2143,7 +2143,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": 66.5
+      "d30": 51.7
     },
     {
       "id": "bp01-074-sp-shadowbeak-seed-of-despair",
@@ -2163,8 +2163,8 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -1.9,
-      "d30": -3.1
+      "d7": 0,
+      "d30": -4.3
     },
     {
       "id": "bp01-075-katress-abyssal-sorcerer",
@@ -2226,7 +2226,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -11.8,
+      "d7": 0,
       "d30": -24.7
     },
     {
@@ -2258,18 +2258,18 @@
       "rarity": "SR",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp01-076-sr-tombat-out-of-nowhere.webp",
-      "price": 4.24,
+      "price": 1.49,
       "low": 1.29,
-      "high": 9.99,
-      "count": 4,
-      "sellers": 4,
+      "high": 5,
+      "count": 3,
+      "sellers": 3,
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 184.6,
-      "d3": 184.6,
-      "d7": 184.6,
-      "d30": -47
+      "d1": -64.9,
+      "d3": 0,
+      "d7": 0,
+      "d30": -81.4
     },
     {
       "id": "bp01-077-pyrin-noct-steed-of-azure-flames",
@@ -2414,7 +2414,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.2,
+      "d3": 0,
       "d7": -0.3,
       "d30": -0.7
     },
@@ -2646,7 +2646,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -2.5,
+      "d7": 0,
       "d30": 2.6
     },
     {
@@ -2710,7 +2710,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": 0
+      "d30": 2.8
     },
     {
       "id": "bp01-097-black-marketeer",
@@ -2750,7 +2750,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.5,
+      "d3": 0,
       "d7": 0,
       "d30": 8.5
     },
@@ -2813,7 +2813,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0,
+      "d3": -0.6,
       "d7": -1.1,
       "d30": -33.3
     },
@@ -2856,7 +2856,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -22.3,
+      "d7": null,
       "d30": -26.2
     },
     {
@@ -2897,7 +2897,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.4,
+      "d3": 0.1,
       "d7": -11.1,
       "d30": null
     },
@@ -3020,8 +3020,8 @@
       "count": 3,
       "sellers": 3,
       "provisional": true,
-      "stale": true,
-      "staleDays": 2,
+      "stale": false,
+      "staleDays": 0,
       "d1": 0,
       "d3": 15.7,
       "d7": 15.7,
@@ -3482,8 +3482,8 @@
       "count": 3,
       "sellers": 3,
       "provisional": true,
-      "stale": true,
-      "staleDays": 2,
+      "stale": false,
+      "staleDays": 0,
       "d1": 0,
       "d3": 0,
       "d7": 0,
@@ -3549,8 +3549,8 @@
       "staleDays": 0,
       "d1": 0,
       "d3": -5,
-      "d7": -5,
-      "d30": -10.3
+      "d7": -10.3,
+      "d30": -8.5
     },
     {
       "id": "bp02-051-bristla-regal-gaze",
@@ -3676,7 +3676,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": 81.4
+      "d30": 90
     },
     {
       "id": "bp02-057-eikthyrdeer-terra-will-of-nature",
@@ -3716,7 +3716,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 3.2,
+      "d3": 0,
       "d7": 6.7,
       "d30": null
     },
@@ -3791,18 +3791,18 @@
       "rarity": "C",
       "type": "Structure",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp02-067-wooden-chest.webp?v=1792988555",
-      "price": 1.49,
+      "price": 1.32,
       "low": 1,
       "high": 2.2,
-      "count": 3,
-      "sellers": 3,
+      "count": 4,
+      "sellers": 4,
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": 12.9,
-      "d7": 12.9,
-      "d30": -5.7
+      "d1": -11.4,
+      "d3": -11.4,
+      "d7": 0,
+      "d30": -16.5
     },
     {
       "id": "bp02-069-refined-metal-axe",
@@ -3821,7 +3821,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 14.8,
+      "d3": 0,
       "d7": 14.8,
       "d30": -11.4
     },
@@ -3927,7 +3927,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -13.1,
+      "d7": 0,
       "d30": -11.1
     },
     {
@@ -4178,9 +4178,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 20.2,
+      "d3": 0,
       "d7": 20.2,
-      "d30": null
+      "d30": 49
     },
     {
       "id": "bp02-089-bear-trap-small",
@@ -4198,7 +4198,7 @@
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 25,
+      "d1": 0,
       "d3": 25,
       "d7": 25,
       "d30": null
@@ -4222,7 +4222,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": -16.3
+      "d30": -9.1
     },
     {
       "id": "bp02-093-poison-arrow-crossbow",
@@ -4232,18 +4232,18 @@
       "rarity": "U",
       "type": "Gear",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp02-093-poison-arrow-crossbow.webp",
-      "price": 1.63,
+      "price": 1.56,
       "low": 0.99,
       "high": 2.2,
-      "count": 7,
-      "sellers": 7,
+      "count": 8,
+      "sellers": 8,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": 9.4,
-      "d7": 41.7,
-      "d30": -0.6
+      "d1": -4.3,
+      "d3": -4.3,
+      "d7": 35.7,
+      "d30": 4.7
     },
     {
       "id": "bp02-097-jetragon-legendary-guardian-dragon",
@@ -4263,7 +4263,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -29.1,
+      "d7": 0,
       "d30": -35.4
     },
     {
@@ -4285,7 +4285,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": -68
+      "d30": -64.5
     },
     {
       "id": "bp02-099-eikthyrdeer-warden-of-the-woods",
@@ -4367,7 +4367,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": -0.1,
       "d7": -1.2,
       "d30": -38.6
     },
@@ -4390,7 +4390,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": -14.9
+      "d30": 0
     },
     {
       "id": "pr-004-fuack-manic-wave-ripper",
@@ -4493,9 +4493,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 20.7,
+      "d3": 9.2,
       "d7": 19.8,
-      "d30": 19.5
+      "d30": 26.1
     },
     {
       "id": "pr-009-loupmoon-glinting-moonlight",
@@ -4516,7 +4516,7 @@
       "d1": 0,
       "d3": 0,
       "d7": -18.9,
-      "d30": 0
+      "d30": -11.9
     },
     {
       "id": "pr-010-jormuntide-ignis-savage-lava-dragon",
@@ -4537,7 +4537,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": 5.6
+      "d30": 7.3
     },
     {
       "id": "pr-011-lovander-heartstealer",
@@ -4597,9 +4597,9 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 6.9,
-      "d3": 0.1,
-      "d7": -7.2,
+      "d1": 0,
+      "d3": 6.9,
+      "d7": -7,
       "d30": null
     },
     {
@@ -4618,9 +4618,9 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 4.7,
-      "d3": -4.3,
-      "d7": -8.2,
+      "d1": 0,
+      "d3": 4.7,
+      "d7": -6.9,
       "d30": null
     },
     {
@@ -4640,8 +4640,8 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
-      "d7": -5.8,
+      "d3": -0.1,
+      "d7": -15,
       "d30": null
     },
     {
@@ -4660,9 +4660,9 @@
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 15.3,
-      "d3": 15.5,
-      "d7": -12.7,
+      "d1": 0,
+      "d3": 15.2,
+      "d7": -3,
       "d30": null
     },
     {
@@ -4682,7 +4682,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": -0.1,
       "d7": -1.2,
       "d30": null
     },
@@ -4704,7 +4704,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -5.4,
+      "d7": 0,
       "d30": null
     },
     {
@@ -4722,11 +4722,11 @@
       "sellers": 3,
       "provisional": true,
       "stale": true,
-      "staleDays": 6,
+      "staleDays": 7,
       "d1": 0,
-      "d3": 0.1,
+      "d3": -0.2,
       "d7": -1.2,
-      "d30": -26.9
+      "d30": -2.4
     },
     {
       "id": "pr-023-jolthog-cryst-midwinter-awakening",
@@ -4745,7 +4745,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.2,
+      "d3": -0.2,
       "d7": -1.2,
       "d30": null
     },
@@ -4766,7 +4766,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": -0.1,
       "d7": -1.1,
       "d30": -60
     },
@@ -4789,7 +4789,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": -9.6
+      "d30": -33.6
     },
     {
       "id": "pr-027-mau-greed-beckons",
@@ -4808,9 +4808,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": 0,
       "d7": -0.6,
-      "d30": -3.6
+      "d30": 6.3
     },
     {
       "id": "pr-029-cattiva-my-first-pal",
@@ -4828,9 +4828,9 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": -4.1,
+      "d1": 0,
       "d3": -1.4,
-      "d7": 10.6,
+      "d7": 7.5,
       "d30": 4
     },
     {
@@ -4851,8 +4851,8 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": null,
-      "d30": 0
+      "d7": 0,
+      "d30": null
     },
     {
       "id": "promo-soul-003",
@@ -4870,10 +4870,10 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 4.5,
-      "d3": 0.9,
+      "d1": 0,
+      "d3": 4.5,
       "d7": 0.9,
-      "d30": -1.7
+      "d30": -0.8
     },
     {
       "id": "promo-soul-005",
@@ -4893,7 +4893,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -25.5,
+      "d7": 0,
       "d30": -25.5
     },
     {
@@ -4912,10 +4912,10 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": -6.7,
+      "d1": 0,
       "d3": 7.7,
       "d7": 7.7,
-      "d30": -9.8
+      "d30": 2.9
     },
     {
       "id": "promo-soul-013",
@@ -4936,7 +4936,7 @@
       "d1": 0,
       "d3": -5.5,
       "d7": -5.5,
-      "d30": -0.1
+      "d30": 0.9
     },
     {
       "id": "promo-soul-017",
@@ -4954,7 +4954,7 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": -2,
+      "d1": 0,
       "d3": 2.1,
       "d7": null,
       "d30": null
@@ -4975,7 +4975,7 @@
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": null,
+      "d1": 0,
       "d3": null,
       "d7": null,
       "d30": null
@@ -4989,14 +4989,14 @@
       "type": "Soul",
       "img": "https://palworldtcg.gg/img/card-thumbnails/promo-soul-019.webp",
       "price": 38.97,
-      "low": 38.91,
+      "low": 38.9,
       "high": 59.99,
       "count": 11,
       "sellers": 12,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": -2.4,
+      "d1": 0,
       "d3": -2.4,
       "d7": null,
       "d30": null
@@ -5018,7 +5018,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.4,
+      "d3": 0.2,
       "d7": -0.4,
       "d30": null
     },
@@ -5123,8 +5123,8 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": -5.6,
-      "d7": 5.7,
+      "d3": 6.3,
+      "d7": 6.3,
       "d30": null
     },
     {
@@ -5208,7 +5208,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": 99.6,
+      "d7": 0,
       "d30": 99.6
     },
     {
@@ -5227,8 +5227,8 @@
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 4.1,
-      "d3": 4.2,
+      "d1": 0,
+      "d3": 3.9,
       "d7": 2.9,
       "d30": -3.8
     },
@@ -5285,8 +5285,8 @@
       "price": 1.99,
       "low": 0.99,
       "high": 2,
-      "count": 5,
-      "sellers": 5,
+      "count": 6,
+      "sellers": 6,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
@@ -5313,7 +5313,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": 8.1,
+      "d7": 0,
       "d30": -8
     },
     {
@@ -5418,7 +5418,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -13.2,
+      "d7": 0,
       "d30": -23.7
     },
     {
@@ -5437,9 +5437,9 @@
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": null,
-      "d3": 162.8,
-      "d7": 0,
+      "d1": 0,
+      "d3": null,
+      "d7": 162.8,
       "d30": 0
     },
     {
@@ -5481,7 +5481,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -44.4,
+      "d7": null,
       "d30": -44.4
     },
     {
@@ -5502,7 +5502,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -3.1,
+      "d7": 0,
       "d30": null
     },
     {
@@ -5545,7 +5545,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": -3.2
+      "d30": 0
     },
     {
       "id": "td02-021-tsr-strike-from-the-darkness",
@@ -5585,7 +5585,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 133.3,
+      "d3": 0,
       "d7": 0,
       "d30": -6.6
     },
@@ -5628,7 +5628,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": -2.4,
-      "d7": -4.8,
+      "d7": -2.4,
       "d30": -14.9
     },
     {
@@ -5648,7 +5648,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": -16.4,
+      "d3": 4.2,
       "d7": -3.8,
       "d30": -11
     },
@@ -5670,8 +5670,8 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": 8.1,
-      "d30": 0
+      "d7": 0,
+      "d30": -32
     },
     {
       "id": "esoul-003",

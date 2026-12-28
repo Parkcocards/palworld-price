@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T20:35:30.173Z",
+  "updated": "2026-12-28T05:08:01.598Z",
   "source": "Median of live eBay asking prices, one listing per seller. Card data from palworldtcg.gg.",
-  "freshCount": 259,
+  "freshCount": 268,
   "cards": [
     {
       "id": "bp01-001-jormuntide-ignis-savage-lava-dragon",
@@ -20,7 +20,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.2,
+      "d3": -0.1,
       "d7": 0.1,
       "d30": 86.7
     },
@@ -41,9 +41,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": 0,
       "d7": 0,
-      "d30": 28
+      "d30": 28.1
     },
     {
       "id": "bp01-001-ssp-jormuntide-ignis-savage-lava-dragon",
@@ -57,14 +57,14 @@
       "low": 118.99,
       "high": 375,
       "count": 15,
-      "sellers": 16,
+      "sellers": 15,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 0.2,
-      "d3": 0,
-      "d7": 3.1,
-      "d30": 7.7
+      "d1": 0,
+      "d3": 0.2,
+      "d7": 0,
+      "d30": 0.5
     },
     {
       "id": "bp01-002-suzaku-hellfire-wings",
@@ -116,18 +116,18 @@
       "rarity": "SP",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp01-002-sp-suzaku-hellfire-wings.webp?v=1783622884",
-      "price": 49.99,
-      "low": 38.99,
-      "high": 120,
+      "price": 38.99,
+      "low": 17.89,
+      "high": 49.99,
       "count": 3,
       "sellers": 3,
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": 0,
-      "d7": 28.2,
-      "d30": 12.4
+      "d1": -22,
+      "d3": -22,
+      "d7": -22,
+      "d30": -12.4
     },
     {
       "id": "bp01-003-gobfin-ignis-blazing-hothead",
@@ -200,18 +200,18 @@
       "rarity": "SR",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp01-004-sr-bushi-ephemeral-blade.webp",
-      "price": 4,
-      "low": 1.99,
+      "price": 3,
+      "low": 1.49,
       "high": 5.35,
-      "count": 3,
-      "sellers": 3,
+      "count": 4,
+      "sellers": 4,
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": 0,
-      "d7": 33.3,
-      "d30": 33.3
+      "d1": -25,
+      "d3": -25,
+      "d7": -25,
+      "d30": 0
     },
     {
       "id": "bp01-005-reptyro-ore-gorger",
@@ -231,7 +231,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -5.9,
+      "d7": 0,
       "d30": 0
     },
     {
@@ -479,12 +479,12 @@
       "count": 3,
       "sellers": 3,
       "provisional": true,
-      "stale": false,
-      "staleDays": 0,
+      "stale": true,
+      "staleDays": 1,
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": -39.2
+      "d30": -39
     },
     {
       "id": "bp01-016-primitive-furnace",
@@ -524,7 +524,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": -18.1,
+      "d3": 0,
       "d7": -18.1,
       "d30": -37.1
     },
@@ -734,9 +734,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": -0.1,
       "d7": 0,
-      "d30": -20.8
+      "d30": -20.7
     },
     {
       "id": "bp01-025-ssp-chillet-dragon-whisperer",
@@ -755,8 +755,8 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": -13.2,
-      "d7": -18.1,
+      "d3": 0,
+      "d7": -13.2,
       "d30": 17.9
     },
     {
@@ -775,8 +775,8 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": -10.6,
-      "d3": -10.4,
+      "d1": 0,
+      "d3": -10.7,
       "d7": -10.6,
       "d30": -50.1
     },
@@ -797,7 +797,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.2,
+      "d3": 0,
       "d7": 0.2,
       "d30": -26.1
     },
@@ -810,7 +810,7 @@
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp01-026-sp-relaxaurus-hungry-gunner.webp?v=1783622930",
       "price": 94.24,
-      "low": 19.79,
+      "low": 19.69,
       "high": 255.46,
       "count": 4,
       "sellers": 4,
@@ -818,9 +818,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": -0.1,
       "d7": 0,
-      "d30": 26.6
+      "d30": 18
     },
     {
       "id": "bp01-027-osr-jormuntide-surging-sea-serpent",
@@ -923,8 +923,8 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
-      "d7": -8.1,
+      "d3": -0.1,
+      "d7": 0,
       "d30": -12.2
     },
     {
@@ -1279,8 +1279,8 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": -9,
-      "d3": -8.8,
+      "d1": 0,
+      "d3": -9,
       "d7": -8.8,
       "d30": -0.7
     },
@@ -1366,7 +1366,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": 17.8
+      "d30": 25.2
     },
     {
       "id": "bp01-049-lyleen-blessing-of-the-goddess",
@@ -1385,9 +1385,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.2,
+      "d3": -0.1,
       "d7": 0.1,
-      "d30": -2.5
+      "d30": -2.4
     },
     {
       "id": "bp01-049-osr-lyleen-blessing-of-the-goddess",
@@ -1401,7 +1401,7 @@
       "low": 19.88,
       "high": 32.95,
       "count": 4,
-      "sellers": 6,
+      "sellers": 7,
       "provisional": true,
       "stale": false,
       "staleDays": 0,
@@ -1449,7 +1449,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -33.1,
+      "d7": 0,
       "d30": -70.3
     },
     {
@@ -1471,7 +1471,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": -32.6
+      "d30": -32.5
     },
     {
       "id": "bp01-051-petallia-sweet-blessings",
@@ -1525,14 +1525,14 @@
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp01-051-sp-petallia-sweet-blessings.webp?v=1783622939",
       "price": 55.68,
       "low": 44.97,
-      "high": 93.88,
+      "high": 84.49,
       "count": 6,
       "sellers": 7,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": -0.1,
       "d7": 0,
       "d30": -1.3
     },
@@ -1554,7 +1554,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": 19.6,
+      "d7": 0,
       "d30": -26.9
     },
     {
@@ -1618,7 +1618,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": 58.1
+      "d30": 63.3
     },
     {
       "id": "bp01-054-warsect-iron-fortress",
@@ -1700,7 +1700,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": -12.6,
+      "d3": 0,
       "d7": 0,
       "d30": 16
     },
@@ -1721,9 +1721,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.4,
+      "d3": 0.2,
       "d7": 0.6,
-      "d30": -2.2
+      "d30": -2
     },
     {
       "id": "bp01-057-dumud-mellow-bounty",
@@ -1817,18 +1817,18 @@
       "rarity": "C",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp01-061-beegarde-knight-of-the-flower-garden.webp?v=1783622924",
-      "price": 2,
+      "price": 2.5,
       "low": 1,
       "high": 2.99,
-      "count": 4,
-      "sellers": 4,
+      "count": 3,
+      "sellers": 3,
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": 0,
-      "d7": 0,
-      "d30": 0
+      "d1": 25,
+      "d3": 25,
+      "d7": 25,
+      "d30": 25
     },
     {
       "id": "bp01-062-wumpo-botan-tropical-sentinel",
@@ -2057,7 +2057,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.5,
+      "d3": 0,
       "d7": -5.8,
       "d30": -7
     },
@@ -2090,18 +2090,18 @@
       "rarity": "SSP",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp01-073-ssp-helzephyr-wings-of-the-moonless-night.webp?v=1783622818",
-      "price": 97.25,
-      "low": 56.29,
+      "price": 103.54,
+      "low": 85.99,
       "high": 164,
-      "count": 6,
-      "sellers": 6,
+      "count": 5,
+      "sellers": 5,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": 0.1,
-      "d7": 0.4,
-      "d30": -30.5
+      "d1": 6.5,
+      "d3": 6.4,
+      "d7": 6.9,
+      "d30": -26
     },
     {
       "id": "bp01-074-shadowbeak-seed-of-despair",
@@ -2136,7 +2136,7 @@
       "low": 8.99,
       "high": 20,
       "count": 4,
-      "sellers": 5,
+      "sellers": 4,
       "provisional": true,
       "stale": false,
       "staleDays": 0,
@@ -2154,7 +2154,7 @@
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp01-074-sp-shadowbeak-seed-of-despair.webp?v=1783622943",
       "price": 60.99,
-      "low": 42.09,
+      "low": 30.29,
       "high": 126.55,
       "count": 4,
       "sellers": 4,
@@ -2178,12 +2178,12 @@
       "low": 3.49,
       "high": 8,
       "count": 4,
-      "sellers": 5,
+      "sellers": 6,
       "provisional": true,
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.2,
+      "d3": 0,
       "d7": 0,
       "d30": -11.9
     },
@@ -2216,18 +2216,18 @@
       "rarity": "SP",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp01-075-sp-katress-abyssal-sorcerer.webp?v=1783622922",
-      "price": 74.91,
+      "price": 84.95,
       "low": 41.99,
       "high": 130,
-      "count": 6,
-      "sellers": 6,
+      "count": 5,
+      "sellers": 5,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": 0,
-      "d7": 0,
-      "d30": -11.8
+      "d1": 13.4,
+      "d3": 13.4,
+      "d7": 13.4,
+      "d30": 0
     },
     {
       "id": "bp01-076-tombat-out-of-nowhere",
@@ -2237,18 +2237,18 @@
       "rarity": "R",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp01-076-tombat-out-of-nowhere.webp?v=1783622946",
-      "price": 2.34,
-      "low": 0.99,
+      "price": 2.99,
+      "low": 1.7,
       "high": 4.98,
-      "count": 6,
-      "sellers": 6,
-      "provisional": false,
+      "count": 4,
+      "sellers": 5,
+      "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": 0,
-      "d7": 0,
-      "d30": -22
+      "d1": 27.8,
+      "d3": 27.8,
+      "d7": 27.8,
+      "d30": -0.3
     },
     {
       "id": "bp01-076-sr-tombat-out-of-nowhere",
@@ -2268,7 +2268,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": -64.9,
+      "d7": -54.2,
       "d30": -81.4
     },
     {
@@ -2290,7 +2290,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": -39.2
+      "d30": -36.3
     },
     {
       "id": "bp01-078-lyleen-noct-providence-of-the-goddess",
@@ -2521,7 +2521,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": 6.7
+      "d30": 0
     },
     {
       "id": "bp01-087-loupmoon-glinting-moonlight",
@@ -2582,7 +2582,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 13.1,
+      "d3": 0,
       "d7": 0,
       "d30": 0
     },
@@ -2603,7 +2603,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 1.7,
+      "d3": 0,
       "d7": 1.7,
       "d30": -9
     },
@@ -2708,7 +2708,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 2.7,
+      "d3": 0,
       "d7": 2.7,
       "d30": 2.7
     },
@@ -2731,7 +2731,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": -2.9
+      "d30": 0
     },
     {
       "id": "bp01-098-elphidran-gentle-radiance",
@@ -2813,7 +2813,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.4,
+      "d3": 0.2,
       "d7": 0.6,
       "d30": -33
     },
@@ -2860,6 +2860,48 @@
       "d30": -26.2
     },
     {
+      "id": "bp02-003-faleris-marcus-soaring-wings",
+      "name": "Faleris – Marcus' Soaring Wings",
+      "set": "BP02",
+      "num": "BP02-003",
+      "rarity": "RR",
+      "type": "Pal",
+      "img": "https://palworldtcg.gg/img/card-thumbnails/bp02-003-faleris-marcus-soaring-wings.webp?v=1792988464",
+      "price": 3.99,
+      "low": 1.99,
+      "high": 4.09,
+      "count": 3,
+      "sellers": 3,
+      "provisional": true,
+      "stale": false,
+      "staleDays": 0,
+      "d1": null,
+      "d3": null,
+      "d7": null,
+      "d30": 0
+    },
+    {
+      "id": "bp02-003-osr-faleris-marcus-soaring-wings",
+      "name": "Faleris – Marcus' Soaring Wings",
+      "set": "BP02",
+      "num": "BP02-003-OSR",
+      "rarity": "OSR",
+      "type": "Pal",
+      "img": "https://palworldtcg.gg/img/card-thumbnails/bp02-003-osr-faleris-marcus-soaring-wings.webp",
+      "price": 6.29,
+      "low": 5.99,
+      "high": 30.29,
+      "count": 3,
+      "sellers": 3,
+      "provisional": true,
+      "stale": false,
+      "staleDays": 0,
+      "d1": null,
+      "d3": null,
+      "d7": null,
+      "d30": -68
+    },
+    {
       "id": "bp02-004-chillet-ignis-ember-clad-dragon",
       "name": "Chillet Ignis – Ember-Clad Dragon",
       "set": "BP02",
@@ -2897,7 +2939,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": -0.1,
       "d7": 0.5,
       "d30": -22.7
     },
@@ -3023,7 +3065,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": null,
+      "d3": 0,
       "d7": null,
       "d30": null
     },
@@ -3041,8 +3083,8 @@
       "count": 3,
       "sellers": 3,
       "provisional": true,
-      "stale": true,
-      "staleDays": 1,
+      "stale": false,
+      "staleDays": 0,
       "d1": 0,
       "d3": 0,
       "d7": 0,
@@ -3161,7 +3203,7 @@
       "rarity": "RR",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp02-025-frostallion-everlasting-rime.webp?v=1792988458",
-      "price": 3.19,
+      "price": 2.19,
       "low": 0.99,
       "high": 3.99,
       "count": 3,
@@ -3169,10 +3211,10 @@
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": 0,
-      "d7": 0,
-      "d30": -5.9
+      "d1": -31.3,
+      "d3": -31.3,
+      "d7": -31.3,
+      "d30": -35.4
     },
     {
       "id": "bp02-027-sweepa-record-breaker",
@@ -3259,6 +3301,27 @@
       "d30": null
     },
     {
+      "id": "bp02-033-sr-pengullet-locked-and-loaded",
+      "name": "Pengullet – Locked and Loaded",
+      "set": "BP02",
+      "num": "BP02-033-SR",
+      "rarity": "SR",
+      "type": "Pal",
+      "img": "https://palworldtcg.gg/img/card-thumbnails/bp02-033-sr-pengullet-locked-and-loaded.webp",
+      "price": 4.09,
+      "low": 1.29,
+      "high": 4.99,
+      "count": 3,
+      "sellers": 3,
+      "provisional": true,
+      "stale": false,
+      "staleDays": 0,
+      "d1": null,
+      "d3": null,
+      "d7": 0,
+      "d30": null
+    },
+    {
       "id": "bp02-039-antique-cabinet",
       "name": "Antique Cabinet",
       "set": "BP02",
@@ -3276,7 +3339,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": 14.4,
+      "d7": 0,
       "d30": 12.4
     },
     {
@@ -3444,7 +3507,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": 23.5,
+      "d7": 0,
       "d30": 48.4
     },
     {
@@ -3461,8 +3524,8 @@
       "count": 3,
       "sellers": 3,
       "provisional": true,
-      "stale": true,
-      "staleDays": 1,
+      "stale": false,
+      "staleDays": 0,
       "d1": 0,
       "d3": 0,
       "d7": 0,
@@ -3490,6 +3553,27 @@
       "d30": 0
     },
     {
+      "id": "bp02-049-osr-anubis-noble-reaper",
+      "name": "Anubis – Noble Reaper",
+      "set": "BP02",
+      "num": "BP02-049-OSR",
+      "rarity": "OSR",
+      "type": "Pal",
+      "img": "https://palworldtcg.gg/img/card-thumbnails/bp02-049-osr-anubis-noble-reaper.webp",
+      "price": 4.5,
+      "low": 3.19,
+      "high": 5.99,
+      "count": 3,
+      "sellers": 3,
+      "provisional": true,
+      "stale": false,
+      "staleDays": 0,
+      "d1": null,
+      "d3": null,
+      "d7": 0,
+      "d30": 0
+    },
+    {
       "id": "bp02-049-ssp-anubis-noble-reaper",
       "name": "Anubis – Noble Reaper",
       "set": "BP02",
@@ -3497,18 +3581,18 @@
       "rarity": "SSP",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp02-049-ssp-anubis-noble-reaper.webp?v=1792988496",
-      "price": 85.74,
-      "low": 79.22,
+      "price": 84.99,
+      "low": 39.49,
       "high": 89.99,
-      "count": 4,
-      "sellers": 4,
-      "provisional": true,
+      "count": 5,
+      "sellers": 5,
+      "provisional": false,
       "stale": false,
       "staleDays": 0,
       "d1": -0.9,
-      "d3": -0.9,
-      "d7": 6.2,
-      "d30": -0.9
+      "d3": -1.7,
+      "d7": -0.4,
+      "d30": -1.7
     },
     {
       "id": "bp02-051-bristla-regal-gaze",
@@ -3749,18 +3833,18 @@
       "rarity": "C",
       "type": "Structure",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp02-067-wooden-chest.webp?v=1792988555",
-      "price": 1.49,
+      "price": 1.32,
       "low": 1,
       "high": 2.2,
-      "count": 3,
-      "sellers": 3,
+      "count": 4,
+      "sellers": 4,
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 12.9,
-      "d3": 0,
+      "d1": -11.4,
+      "d3": -11.4,
       "d7": 0,
-      "d30": -5.7
+      "d30": -16.5
     },
     {
       "id": "bp02-069-refined-metal-axe",
@@ -3799,7 +3883,7 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 20.2,
+      "d1": 0,
       "d3": 20.2,
       "d7": 0,
       "d30": -16.8
@@ -3879,7 +3963,7 @@
       "low": 17.79,
       "high": 39.99,
       "count": 3,
-      "sellers": 3,
+      "sellers": 4,
       "provisional": true,
       "stale": false,
       "staleDays": 0,
@@ -3924,9 +4008,9 @@
       "sellers": 3,
       "provisional": true,
       "stale": true,
-      "staleDays": 6,
+      "staleDays": 7,
       "d1": 0,
-      "d3": null,
+      "d3": 0,
       "d7": null,
       "d30": null
     },
@@ -4211,18 +4295,18 @@
       "rarity": "U",
       "type": "Gear",
       "img": "https://palworldtcg.gg/img/card-thumbnails/bp02-093-poison-arrow-crossbow.webp",
-      "price": 1.56,
+      "price": 1.49,
       "low": 0.99,
       "high": 2.2,
-      "count": 8,
-      "sellers": 8,
+      "count": 9,
+      "sellers": 9,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 4.7,
-      "d3": 0,
-      "d7": -4.3,
-      "d30": 4.7
+      "d1": -4.5,
+      "d3": -4.5,
+      "d7": -4.5,
+      "d30": 0
     },
     {
       "id": "bp02-097-jetragon-legendary-guardian-dragon",
@@ -4242,7 +4326,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 0,
-      "d7": 41.1,
+      "d7": 0,
       "d30": -8.8
     },
     {
@@ -4325,7 +4409,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.2,
+      "d3": -0.1,
       "d7": 61.5,
       "d30": -0.8
     },
@@ -4474,7 +4558,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 23.5,
-      "d30": 23.5
+      "d30": 26.6
     },
     {
       "id": "pr-010-jormuntide-ignis-savage-lava-dragon",
@@ -4514,9 +4598,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 3,
+      "d3": 0,
       "d7": 17.9,
-      "d30": 0.3
+      "d30": 11.9
     },
     {
       "id": "pr-012-foxparks-light-of-courage",
@@ -4533,9 +4617,9 @@
       "sellers": 3,
       "provisional": true,
       "stale": true,
-      "staleDays": 6,
+      "staleDays": 7,
       "d1": 0,
-      "d3": 0.3,
+      "d3": 0,
       "d7": -12.3,
       "d30": null
     },
@@ -4556,7 +4640,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.2,
+      "d3": -0.1,
       "d7": 6.5,
       "d30": null
     },
@@ -4578,7 +4662,7 @@
       "staleDays": 0,
       "d1": 0,
       "d3": 4.8,
-      "d7": 9.4,
+      "d7": 4.8,
       "d30": null
     },
     {
@@ -4597,9 +4681,9 @@
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 38.5,
-      "d3": 35.4,
-      "d7": 21.7,
+      "d1": 0,
+      "d3": 35.3,
+      "d7": 29.6,
       "d30": null
     },
     {
@@ -4610,7 +4694,7 @@
       "rarity": "PR",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/pr-017-leezpunk-treasure-bandit.webp",
-      "price": 141.92,
+      "price": 135.77,
       "low": 121.97,
       "high": 183.4,
       "count": 4,
@@ -4618,9 +4702,9 @@
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": -2,
-      "d7": -12.3,
+      "d1": -4.3,
+      "d3": -6.6,
+      "d7": -13.7,
       "d30": null
     },
     {
@@ -4632,15 +4716,15 @@
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/pr-018-lamball-my-first-pal.webp",
       "price": 171.11,
-      "low": 97.4,
+      "low": 91.26,
       "high": 350,
-      "count": 6,
-      "sellers": 6,
+      "count": 5,
+      "sellers": 5,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.2,
+      "d3": -0.1,
       "d7": 0,
       "d30": null
     },
@@ -4661,7 +4745,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": -4.1,
+      "d3": -3.2,
       "d7": -4.1,
       "d30": null
     },
@@ -4682,7 +4766,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": -0.1,
       "d7": 0,
       "d30": null
     },
@@ -4724,7 +4808,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": 0,
       "d7": 0,
       "d30": 6.3
     },
@@ -4736,18 +4820,18 @@
       "rarity": "PR",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/pr-029-cattiva-my-first-pal.webp",
-      "price": 49.01,
+      "price": 47.01,
       "low": 29.99,
-      "high": 90,
-      "count": 21,
-      "sellers": 21,
+      "high": 84.97,
+      "count": 20,
+      "sellers": 20,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": 0,
-      "d7": 4.3,
-      "d30": 15.3
+      "d1": -4.1,
+      "d3": -4.1,
+      "d7": 4.5,
+      "d30": 10.6
     },
     {
       "id": "promo-soul-000",
@@ -4778,18 +4862,18 @@
       "rarity": "PR",
       "type": "Soul",
       "img": "https://palworldtcg.gg/img/card-thumbnails/promo-soul-003.webp?v=1786871184",
-      "price": 58,
-      "low": 24.39,
-      "high": 125,
-      "count": 11,
-      "sellers": 11,
+      "price": 57,
+      "low": 24.29,
+      "high": 100,
+      "count": 10,
+      "sellers": 10,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 1.8,
-      "d3": -0.9,
-      "d7": -0.9,
-      "d30": 0
+      "d1": -1.7,
+      "d3": 0,
+      "d7": 0,
+      "d30": -1.7
     },
     {
       "id": "promo-soul-005",
@@ -4845,13 +4929,13 @@
       "low": 44.78,
       "high": 98,
       "count": 18,
-      "sellers": 20,
+      "sellers": 19,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": -0.5,
-      "d7": -0.5,
+      "d3": 0,
+      "d7": -10.9,
       "d30": -11.5
     },
     {
@@ -4862,17 +4946,17 @@
       "rarity": "PR",
       "type": "Soul",
       "img": "https://palworldtcg.gg/img/card-thumbnails/promo-soul-017.webp",
-      "price": 48.96,
+      "price": 48,
       "low": 19.99,
-      "high": 110,
-      "count": 11,
-      "sellers": 12,
+      "high": 84.92,
+      "count": 10,
+      "sellers": 11,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": -39.5,
-      "d7": 2,
+      "d1": -2,
+      "d3": -2,
+      "d7": -2,
       "d30": null
     },
     {
@@ -4889,8 +4973,8 @@
       "count": 3,
       "sellers": 3,
       "provisional": true,
-      "stale": false,
-      "staleDays": 0,
+      "stale": true,
+      "staleDays": 1,
       "d1": 0,
       "d3": 0,
       "d7": 0,
@@ -4908,7 +4992,7 @@
       "low": 38.89,
       "high": 59.99,
       "count": 11,
-      "sellers": 12,
+      "sellers": 11,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
@@ -4932,11 +5016,32 @@
       "sellers": 3,
       "provisional": true,
       "stale": true,
-      "staleDays": 3,
+      "staleDays": 4,
       "d1": 0,
       "d3": 0,
       "d7": null,
       "d30": null
+    },
+    {
+      "id": "ss01-003-osr-depresso-serious-at-midnight",
+      "name": "Depresso – Midnight Overdrive",
+      "set": "SS01",
+      "num": "SS01-003-OSR",
+      "rarity": "OSR",
+      "type": "Pal",
+      "img": "https://palworldtcg.gg/img/card-thumbnails/ss01-003-osr-depresso-serious-at-midnight.webp?v=1792988676",
+      "price": 5.56,
+      "low": 4.09,
+      "high": 6.99,
+      "count": 3,
+      "sellers": 3,
+      "provisional": true,
+      "stale": false,
+      "staleDays": 0,
+      "d1": null,
+      "d3": null,
+      "d7": null,
+      "d30": -20.5
     },
     {
       "id": "ss01-004-osr-cattiva-full-of-confidence",
@@ -4955,7 +5060,7 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0,
+      "d3": -0.2,
       "d7": 0.4,
       "d30": null
     },
@@ -4988,18 +5093,39 @@
       "rarity": "TSP",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/td01-001-tsp-grizzbolt-rumbling-tank.webp?v=1783622818",
-      "price": 127,
-      "low": 68.99,
+      "price": 98,
+      "low": 39.49,
       "high": 169.88,
+      "count": 4,
+      "sellers": 4,
+      "provisional": true,
+      "stale": false,
+      "staleDays": 0,
+      "d1": -22.8,
+      "d3": -22.8,
+      "d7": -22.8,
+      "d30": 0
+    },
+    {
+      "id": "td01-001-tsr-grizzbolt-rumbling-tank",
+      "name": "Grizzbolt – Rumbling Tank",
+      "set": "TD01",
+      "num": "TD01-001-TSR",
+      "rarity": "TSR",
+      "type": "Pal",
+      "img": "https://palworldtcg.gg/img/card-thumbnails/td01-001-tsr-grizzbolt-rumbling-tank.webp?v=1783622824",
+      "price": 8.99,
+      "low": 1.49,
+      "high": 41.78,
       "count": 3,
       "sellers": 3,
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": 0,
-      "d7": 29.6,
-      "d30": 29.6
+      "d1": null,
+      "d3": null,
+      "d7": 0,
+      "d30": 0
     },
     {
       "id": "td01-003-kelpsea-ignis-balmy-magma",
@@ -5038,9 +5164,9 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": -10.1,
+      "d1": 0,
       "d3": 13.3,
-      "d7": 6.5,
+      "d7": 13.3,
       "d30": 20.1
     },
     {
@@ -5062,7 +5188,7 @@
       "d1": 0,
       "d3": 0,
       "d7": 0,
-      "d30": -6.3
+      "d30": -3.2
     },
     {
       "id": "td01-010-single-shot-rifle",
@@ -5107,6 +5233,27 @@
       "d30": -24.7
     },
     {
+      "id": "td01-011-tsr-ignis-breath",
+      "name": "Ignis Breath",
+      "set": "TD01",
+      "num": "TD01-011-TSR",
+      "rarity": "TSR",
+      "type": "Event",
+      "img": "https://palworldtcg.gg/img/card-thumbnails/td01-011-tsr-ignis-breath.webp?v=1783622811",
+      "price": 9.98,
+      "low": 3.19,
+      "high": 19,
+      "count": 3,
+      "sellers": 3,
+      "provisional": true,
+      "stale": false,
+      "staleDays": 0,
+      "d1": null,
+      "d3": null,
+      "d7": 0,
+      "d30": 99.6
+    },
+    {
       "id": "td01-012-tsp-elphidran-aqua-gentle-ripples",
       "name": "Elphidran Aqua – Gentle Ripples",
       "set": "TD01",
@@ -5123,9 +5270,9 @@
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": -3.8,
+      "d3": -3.9,
       "d7": -3.9,
-      "d30": -2.5
+      "d30": -2.4
     },
     {
       "id": "td01-012-tsr-elphidran-aqua-gentle-ripples",
@@ -5209,7 +5356,7 @@
       "d1": 0,
       "d3": 8.1,
       "d7": 8.1,
-      "d30": 3
+      "d30": 6.1
     },
     {
       "id": "td01-024-ribbuny-little-princess",
@@ -5324,18 +5471,18 @@
       "rarity": "TSR",
       "type": "Pal",
       "img": "https://palworldtcg.gg/img/card-thumbnails/td02-006-tsr-broncherry-brimming-adoration.webp?v=1783622868",
-      "price": 6.29,
+      "price": 3.19,
       "low": 3,
-      "high": 38.5,
+      "high": 6.29,
       "count": 3,
-      "sellers": 3,
+      "sellers": 4,
       "provisional": true,
       "stale": false,
       "staleDays": 0,
-      "d1": 0,
-      "d3": -52.1,
-      "d7": -52.1,
-      "d30": -52.1
+      "d1": -49.3,
+      "d3": -49.3,
+      "d7": -84,
+      "d30": -75.7
     },
     {
       "id": "td02-007-mammorest-roar-of-the-wilds",
@@ -5412,11 +5559,11 @@
       "low": 118.01,
       "high": 197.98,
       "count": 12,
-      "sellers": 12,
+      "sellers": 13,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 1.7,
+      "d1": 0,
       "d3": 1.7,
       "d7": 1.7,
       "d30": 1.7
@@ -5433,7 +5580,7 @@
       "low": 11.49,
       "high": 30,
       "count": 3,
-      "sellers": 4,
+      "sellers": 3,
       "provisional": true,
       "stale": false,
       "staleDays": 0,
@@ -5464,6 +5611,48 @@
       "d30": -6.6
     },
     {
+      "id": "td03-018-egg-incubator",
+      "name": "Egg Incubator",
+      "set": "TD03",
+      "num": "TD03-018",
+      "rarity": "TD",
+      "type": "Structure",
+      "img": "https://palworldtcg.gg/img/card-thumbnails/td03-018-egg-incubator.webp",
+      "price": 1.49,
+      "low": 1.15,
+      "high": 2.2,
+      "count": 3,
+      "sellers": 3,
+      "provisional": true,
+      "stale": false,
+      "staleDays": 0,
+      "d1": null,
+      "d3": null,
+      "d7": null,
+      "d30": null
+    },
+    {
+      "id": "td04-018-large-ceiling-lamp",
+      "name": "Large Ceiling Lamp",
+      "set": "TD04",
+      "num": "TD04-018",
+      "rarity": "TD",
+      "type": "Structure",
+      "img": "https://palworldtcg.gg/img/card-thumbnails/td04-018-large-ceiling-lamp.webp",
+      "price": 1.49,
+      "low": 1.15,
+      "high": 2.2,
+      "count": 3,
+      "sellers": 3,
+      "provisional": true,
+      "stale": false,
+      "staleDays": 0,
+      "d1": null,
+      "d3": null,
+      "d7": null,
+      "d30": null
+    },
+    {
       "id": "esoul-002",
       "name": "Soul – Gold Soul Card (Cattiva)",
       "set": "ESOUL",
@@ -5473,16 +5662,16 @@
       "img": "https://i.ebayimg.com/images/g/5l0AAeSw3P5q7e2U/s-l225.jpg",
       "price": 877.88,
       "low": 500,
-      "high": 1399.95,
+      "high": 1299,
       "count": 12,
       "sellers": 13,
       "provisional": false,
       "stale": false,
       "staleDays": 0,
       "d1": 0,
-      "d3": 0.1,
+      "d3": 0,
       "d7": -12.2,
-      "d30": -18.3
+      "d30": -20.2
     },
     {
       "id": "esoul-000",
@@ -5542,10 +5731,10 @@
       "provisional": false,
       "stale": false,
       "staleDays": 0,
-      "d1": 1.1,
+      "d1": 0,
       "d3": 1.1,
-      "d7": 1.1,
-      "d30": -1.1
+      "d7": 4.4,
+      "d30": 0
     }
   ]
 }
